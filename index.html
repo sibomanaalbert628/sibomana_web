@@ -99,6 +99,73 @@ body {
 .menu-item.active {
     color: #b8ff20;
 }
+/* SOCIAL MEDIA TASKS */
+.task-section {
+    margin-top: 20px;
+}
+
+.task-card {
+    background: #14213d;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 15px;
+    border: 1px solid #263653;
+}
+
+.task-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.task-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.task-info {
+    flex: 1;
+    text-align: left;
+}
+
+.task-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.task-info p {
+    color: #9aaaca;
+    font-size: 12px;
+}
+
+.task-reward {
+    color: #b8ff20;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.task-button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #b8ff20;
+    color: #07101f;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.telegram-bg { background: #229ED9; }
+.facebook-bg { background: #1877F2; }
+.instagram-bg { background: #C13584; }
+.youtube-bg { background: #FF0033; }
 </style>
 </head>
 
@@ -110,6 +177,7 @@ body {
 </div>
 
 <div class="content">
+
 
     <div class="card">
         <h2>⛏️ Mine</h2>
@@ -159,14 +227,60 @@ function openPage(page) {
 
     if (page === "Tasks") {
         status.innerHTML = `
-            <h2>Task Center</h2>
+    <h2>Social Media Tasks</h2>
 
-            <div>Daily Check-in <strong>+5 SB</strong></div>
-            <div>Join Telegram <strong>+25 SB</strong></div>
-            <div>Invite Friend <strong>+50 SB</strong></div>
-            <div>Follow Social Media <strong>+80 SB</strong></div>
-        `;
-        return;
+    <div class="task-section">
+
+        <div class="task-card">
+            <div class="task-top">
+                <div class="task-logo telegram-bg">✈️</div>
+                <div class="task-info">
+                    <h3>Telegram</h3>
+                    <p>Join our Telegram channel</p>
+                </div>
+                <div class="task-reward">+25 SB</div>
+            </div>
+            <button class="task-button">Go</button>
+        </div>
+
+        <div class="task-card">
+            <div class="task-top">
+                <div class="task-logo facebook-bg">f</div>
+                <div class="task-info">
+                    <h3>Facebook</h3>
+                    <p>Follow our Facebook page</p>
+                </div>
+                <div class="task-reward">+80 SB</div>
+            </div>
+            <button class="task-button">Go</button>
+        </div>
+
+        <div class="task-card">
+            <div class="task-top">
+                <div class="task-logo instagram-bg">📷</div>
+                <div class="task-info">
+                    <h3>Instagram</h3>
+                    <p>Follow our Instagram account</p>
+                </div>
+                <div class="task-reward">+80 SB</div>
+            </div>
+            <button class="task-button">Go</button>
+        </div>
+
+        <div class="task-card">
+            <div class="task-top">
+                <div class="task-logo youtube-bg">▶</div>
+                <div class="task-info">
+                    <h3>YouTube</h3>
+                    <p>Subscribe to our YouTube channel</p>
+                </div>
+                <div class="task-reward">+80 SB</div>
+            </div>
+            <button class="task-button">Go</button>
+        </div>
+
+    </div>
+`; return;
     }
 
     const messages = {

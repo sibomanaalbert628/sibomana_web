@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sibomana App</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #0b1428;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.header {
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 25px;
+}
+
+.balance {
+    margin-top: 10px;
+    color: #b8ff20;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.content {
+    padding: 20px;
+    padding-bottom: 100px;
+}
+
+.card {
+    background: #14213d;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.mine-button {
+    background: #b8ff20;
+    color: #07101f;
+    border: none;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.mine-button:active {
+    transform: scale(0.95);
+}
+
+.bottom-menu {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 85px;
+    background: #101d35;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #263653;
+}
+
+.menu-item {
+    background: none;
+    border: none;
+    color: #9aaaca;
+    font-size: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-item .icon {
+    font-size: 27px;
+}
+
+.menu-item.active {
+    color: #b8ff20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Sibomana App 🤖</h1>
+    <div class="balance">0.00 SB</div>
+</div>
+
+<div class="content">
+
+    <div class="card">
+        <h2>⛏️ Mine</h2>
+        <p>Start your mining session</p>
+
+        <button class="mine-button" onclick="startMining()">
+            MINE
+        </button>
+
+        <p id="status">Mining is not active</p>
+    </div>
+
+</div>
+
+<div class="bottom-menu">
+
+    <button class="menu-item" onclick="openPage('Tasks')">
+        <span class="icon">📋</span>
+        Tasks
+    </button>
+
+    <button class="menu-item" onclick="openPage('Miners')">
+        <span class="icon">⚡</span>
+        Miners
+    </button>
+
+    <button class="menu-item active" onclick="openPage('Mine')">
+        <span class="icon">⛏️</span>
+        Mine
+    </button>
+
+    <button class="menu-item" onclick="openPage('Friends')">
+        <span class="icon">👥</span>
+        Friends
+    </button>
+
+    <button class="menu-item" onclick="openPage('Wallet')">
+        <span class="icon">👛</span>
+        Wallet
+    </button>
+
+</div>
+
+<script>
+
+function openPage(page) {
+    alert(page + " page will be added.");
+}
+
+function startMining() {
+    document.getElementById("status").innerText =        "Mining session started! ⛏️";
+}
+
+</script>
+
+</body>
+</html>

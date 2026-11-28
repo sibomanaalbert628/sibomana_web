@@ -154,23 +154,35 @@ body {
 </div>
 
 <script>
-
 function openPage(page) {
+    const status = document.getElementById("status");
+
+    if (page === "Tasks") {
+        status.innerHTML = `
+            <h2>Task Center</h2>
+
+            <div>Daily Check-in <strong>+5 SB</strong></div>
+            <div>Join Telegram <strong>+25 SB</strong></div>
+            <div>Invite Friend <strong>+50 SB</strong></div>
+            <div>Follow Social Media <strong>+80 SB</strong></div>
+        `;
+        return;
+    }
+
     const messages = {
-        Tasks: "Tasks page coming soon",
         Miners: "Miners page coming soon",
         Mine: "Mining page",
         Friends: "Friends page coming soon",
         Wallet: "Wallet page coming soon"
     };
-    document.getElementById("status").innerText = messages[page];
+
+    status.innerText = messages[page] || "Coming soon";
 }
 
 function startMining() {
     document.getElementById("status").innerText =
         "Mining session started! ⛏️";
 }
-
 </script>
 
 </body>
